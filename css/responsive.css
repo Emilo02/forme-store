@@ -1,0 +1,373 @@
+
+/* =========================================
+   FORME — RESPONSIVE STYLES
+========================================= */
+
+/* TABLETS — 1024px */
+@media (max-width: 1024px) {
+    :root {
+        --container-padding: 5%;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .hero-content {
+        max-width: 600px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .about-grid {
+        gap: 40px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+/* MOBILE NAVIGATION — 768px */
+@media (max-width: 768px) {
+    :root {
+        --container-padding: 5%;
+    }
+
+    .announcement-bar {
+        font-size: 10px;
+        padding: 10px 12px;
+        text-align: center;
+    }
+
+    .site-header {
+        position: relative;
+    }
+
+    .nav-container {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 36px;
+        height: 36px;
+        padding: 6px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        z-index: 20;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 23px;
+        height: 1.5px;
+        background: var(--color-dark);
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 15px var(--container-padding) 25px;
+        background: var(--color-white);
+        border-top: 1px solid var(--color-border);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.05);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+        z-index: 15;
+    }
+
+    .nav-links.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+
+    .nav-logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .nav-actions {
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 580px;
+        padding: 80px 0;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 9vw, 64px);
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .intro-section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .intro-section h2 {
+        font-size: clamp(30px, 6vw, 44px);
+    }
+
+    .categories-section,
+    .featured-section,
+    .about-section,
+    .newsletter-section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .category-grid {
+        gap: 18px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 14px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image {
+        order: -1;
+    }
+
+    .newsletter-form {
+        max-width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* SMALL PHONES — 480px */
+@media (max-width: 480px) {
+    :root {
+        --container-padding: 20px;
+    }
+
+    .announcement-bar {
+        font-size: 9px;
+        letter-spacing: 0.08em;
+    }
+
+    .nav-container {
+        min-height: 66px;
+    }
+
+    .nav-logo {
+        font-size: 25px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .nav-search,
+    .nav-cart {
+        font-size: 13px;
+    }
+
+    .cart-count {
+        min-width: 16px;
+        height: 16px;
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        line-height: 1.05;
+    }
+
+    .hero p {
+        max-width: 310px;
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .hero .button {
+        width: 100%;
+        max-width: 260px;
+        justify-content: center;
+    }
+
+    .intro-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .intro-section h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .categories-section,
+    .featured-section,
+    .about-section,
+    .newsletter-section {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .category-card img {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px 12px;
+    }
+
+    .product-card h3 {
+        font-size: 15px;
+    }
+
+    .product-card .product-price {
+        font-size: 13px;
+    }
+
+    .product-card .add-to-cart {
+        font-size: 10px;
+    }
+
+    .about-grid {
+        gap: 25px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .newsletter-section h2 {
+        font-size: 32px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 18px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+/* ACCESSIBILITY — REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =========================================
+   FORME — MOBILE HAMBURGER VISIBILITY
+========================================= */
+
+@media (max-width: 768px) {
+    .header .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        padding: 9px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        position: relative;
+        z-index: 1100;
+    }
+
+    .header .menu-toggle span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        min-height: 2px;
+        background-color: #39332D;
+        border-radius: 2px;
+        opacity: 1;
+    }
+}

@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product — FORME | Contemporary Living</title>
+    <meta name="description" content="Discover thoughtfully designed furniture, lighting and objects by FORME.">
+    <meta name="theme-color" content="#F5F1EA">
+
+    <link rel="icon" type="image/webp" href="images/favicon.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/product.css">
+
+    <script src="js/products.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/product.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        COMPLIMENTARY SHIPPING ON ORDERS OVER €150
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="nav-container container" aria-label="Main navigation">
+
+            <button class="menu-toggle" type="button"
+                aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links">
+                <a href="shop.html">SHOP</a>
+                <a href="index.html#categories">COLLECTIONS</a>
+                <a href="index.html#about">OUR STORY</a>
+            </div>
+
+            <a href="index.html" class="nav-logo">FORME</a>
+
+            <div class="nav-actions">
+                <a href="shop.html" class="nav-search" aria-label="Browse products">
+                    <svg width="19" height="19" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m20 20-4-4"></path>
+                    </svg>
+                </a>
+
+                <a href="cart.html" class="nav-cart" aria-label="Shopping bag">
+                    BAG <span class="cart-count">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BREADCRUMB -->
+        <div class="container product-breadcrumb">
+            <a href="index.html">HOME</a>
+            <span>/</span>
+            <a href="shop.html">SHOP</a>
+            <span>/</span>
+            <span id="breadcrumb-product">PRODUCT</span>
+        </div>
+
+        <!-- PRODUCT DETAILS -->
+        <section class="product-section container">
+
+            <div class="product-layout">
+
+                <!-- PRODUCT GALLERY -->
+                <div class="product-gallery">
+
+                    <div class="product-main-image">
+                        <img id="product-main-image"
+                            src=""
+                            alt="Product image">
+                    </div>
+
+                    <div class="product-thumbnails" id="product-thumbnails">
+                        <!-- Generated with JavaScript -->
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT INFORMATION -->
+                <div class="product-information">
+
+                    <span class="eyebrow" id="product-category">
+                        COLLECTION
+                    </span>
+
+                    <h1 id="product-name">Product Name</h1>
+
+                    <p class="product-detail-price" id="product-price">
+                        €0.00
+                    </p>
+
+                    <div class="product-description" id="product-description">
+                        Product description.
+                    </div>
+
+                    <div class="product-divider"></div>
+
+                    <!-- VARIANTS -->
+                    <div class="product-option">
+                        <label for="product-variant">
+                            FINISH / COLOUR
+                        </label>
+
+                        <select id="product-variant">
+                            <!-- Generated with JavaScript -->
+                        </select>
+                    </div>
+
+                    <!-- QUANTITY -->
+                    <div class="product-option">
+                        <label for="product-quantity">QUANTITY</label>
+
+                        <div class="quantity-selector">
+                            <button type="button" id="quantity-minus"
+                                aria-label="Decrease quantity">−</button>
+
+                            <input type="number" id="product-quantity"
+                                value="1" min="1" max="99">
+
+                            <button type="button" id="quantity-plus"
+                                aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+
+                    <!-- ADD TO CART -->
+                    <button class="button button-primary product-add-button"
+                        type="button" id="product-add-to-cart">
+                        ADD TO BAG
+                    </button>
+
+                    <p class="product-feedback" id="product-feedback"
+                        role="status" aria-live="polite"></p>
+
+                    <div class="product-divider"></div>
+
+                    <!-- PRODUCT DETAILS -->
+                    <div class="product-extra-details">
+
+                        <div class="product-extra-item">
+                            <span>MATERIAL</span>
+                            <p id="product-material">—</p>
+                        </div>
+
+                        <div class="product-extra-item">
+                            <span>DIMENSIONS</span>
+                            <p id="product-dimensions">—</p>
+                        </div>
+
+                        <div class="product-extra-item">
+                            <span>COLOUR</span>
+                            <p id="product-colour">—</p>
+                        </div>
+
+                    </div>
+
+                    <div class="product-shipping-note">
+                        Complimentary shipping on orders over €150.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RELATED PRODUCTS -->
+        <section class="related-products-section">
+            <div class="container">
+
+                <div class="related-products-heading">
+                    <span class="eyebrow">DISCOVER MORE</span>
+                    <h2>You May Also Like</h2>
+                </div>
+
+                <div class="product-grid" id="related-products">
+                    <!-- Generated with JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">FORME</a>
+                    <p>
+                        Thoughtful design for contemporary living.
+                        Objects made to be lived with.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>EXPLORE</h3>
+                    <a href="shop.html">Shop All</a>
+                    <a href="shop.html?category=furniture">Furniture</a>
+                    <a href="shop.html?category=lighting">Lighting</a>
+                    <a href="shop.html?category=objects">Objects</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>INFORMATION</h3>
+                    <a href="index.html#about">Our Story</a>
+                    <a href="index.html#newsletter">Newsletter</a>
+                    <a href="cart.html">Shopping Bag</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 FORME. CONCEPT STORE DEMO.</p>
+                <p>OBJECTS FOR BETTER LIVING.</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
